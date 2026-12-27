@@ -86,7 +86,7 @@ h2{font-size:clamp(3rem,8vw,5rem);margin-bottom:14px}
 footer{text-align:center;padding:24px;color:var(--ash);font-size:1rem;border-top:1px solid #2a1a1b}
 
 /* terminal + snake */
-.fab{position:fixed;right:18px;bottom:18px;z-index:45;width:50px;height:50px;background:var(--iron);border:1px solid var(--blood);color:var(--bone);cursor:pointer;font-size:1.1rem}
+.term-btn{position:fixed;right:18px;bottom:18px;z-index:45;width:50px;height:50px;background:var(--iron);border:1px solid var(--blood);color:var(--bone);cursor:pointer;font-size:1.1rem}
 #terminal{position:fixed;right:18px;bottom:80px;z-index:45;width:min(380px,calc(100vw - 36px));height:280px;display:none;flex-direction:column;background:#090708;border:1px solid var(--blood);font:.85rem/1.5 ui-monospace,Menlo,Consolas,monospace;box-shadow:0 20px 60px #000}
 #terminal.open{display:flex}
 #termBody{flex:1;overflow-y:auto;padding:12px;overflow-wrap:anywhere}
@@ -195,7 +195,7 @@ footer{text-align:center;padding:24px;color:var(--ash);font-size:1rem;border-top
 
 <footer>TAR000</footer>
 
-<button class="fab" type="button" aria-label="Ouvrir le terminal" onclick="toggleTerminal()"><i class="fas fa-terminal"></i></button>
+<button class="term-btn" type="button" aria-label="Ouvrir le terminal" onclick="toggleTerminal()"><i class="fas fa-terminal"></i></button>
 <div id="terminal">
   <div id="termBody"><div>Welcome to TAR000 OS. Type 'help' for commands.</div></div>
   <input id="termInput" autocomplete="off" aria-label="Commande" placeholder="> help">
